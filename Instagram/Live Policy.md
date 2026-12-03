@@ -1,6 +1,14 @@
 Report a live broadcast on Instagram
 ====================================
 
+How do I report an Instagram Live?
+
+What Instagram Live content can I report?
+
+What happens after I report Instagram Live?
+
+I have a different question
+
 Learn how to [report non-live content](https://l.facebook.com/l.php?u=https%3A%2F%2Fhelp.instagram.com%2F372161259539444) on Instagram.
 
 Reporting a live broadcast from the Instagram app or from a computer on Instagram.com

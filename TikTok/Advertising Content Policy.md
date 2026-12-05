@@ -4728,7 +4728,7 @@ Examples of what is not allowed:
 Gambling and Games
 ==================
 
-Last updated: November 2026
+Last updated: December 2026
 
 Principle
 ---------

@@ -3272,13 +3272,13 @@ We comply with requests for removal of:
 About recommendations on Facebook
 =================================
 
-What are Facebook recommendations?
+How are Facebook recommendations personalized?
 
-What content does Facebook recommend?
+What content is not recommended?
 
-What content does Facebook not recommend?
+Why is my Page not recommended?
 
-How do Facebook recommendations work?
+How do recommendation guidelines work?
 
 I have a different question
 

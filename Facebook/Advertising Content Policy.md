@@ -3552,11 +3552,7 @@ Play
 
 \-3:33
 
-Mute
-
 Enter Fullscreen
-
-Sharing and reporting options
 
 Something went wrong
 

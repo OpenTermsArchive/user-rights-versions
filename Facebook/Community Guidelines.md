@@ -3272,16 +3272,6 @@ We comply with requests for removal of:
 About recommendations on Facebook
 =================================
 
-How are Facebook recommendations personalized?
-
-What content is not recommended?
-
-Why is my Page not recommended?
-
-How do recommendation guidelines work?
-
-I have a different question
-
 We make personalized recommendations to the people who use our services to help them discover new communities and content. Both Facebook and Instagram may recommend content, profiles, and entities (such as Pages, Groups, or Events) that people do not already follow. Some examples of our recommendation experiences include Pages You May Like, “Suggested For You” posts in Feed, People You May Know, or Groups You Should Join.
 
 Our goal is to make recommendations that are relevant and valuable to each person who sees them. We work towards our goal by personalizing recommendations, which means making unique recommendations for each person. For example, if you and another person have Facebook Friends in common, we may suggest that person as a potential new Friend for you.

@@ -3548,14 +3548,6 @@ To help prevent discrimination, our Discriminatory Practices advertising policy 
 
 Watch a video to learn tips to fix ads rejected due to this policy:
 
-\-3:33
-
-Something went wrong
-
-We're having trouble with playing this video.
-
-[Learn more](https://www.facebook.com/help/396404120401278/list)
-
 **Note:** The Credit special ad category has been replaced by the Financial products and services category. This video covers the credit components that are in scope for our requirements. Additionally, this category has expanded to include financial products and services, which you can [learn more about here](https://www.facebook.com/business/help/510724041294968).
 
 When you run financial products and services ads, you may need to choose Special Ad Category during the creation of your campaign. You'll need to do this if:

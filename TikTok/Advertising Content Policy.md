@@ -7622,14 +7622,7 @@ Singapore
 
   
 
-**Social casino games are allowed if the following requirements are met:**
-
-*   Work with a TikTok sales representative to determine eligibility and obtain permission to run ads.
-    
-*   Do not involve real money or financial rewards. It should be clear from the presentation of the ad that players cannot win real money.
-    
-
-  
+**Social casino games are not allowed.**
 
 Slovakia
 

@@ -4891,65 +4891,30 @@ Argentina
 
 **Offline gambling**
 
-*   **Brick and mortar casinos are allowed if the following requirement is met:**
-    
-    *   Work with a TikTok sales representative to determine eligibility and obtain permission to run ads.
-        
-
-  
-
-**Online gambling**
-
-*   Online casinos are allowed if the following requirement is met:
-    
-    *   Work with a TikTok sales representative to determine eligibility and obtain permission to run ads.
-        
-*   Sports betting is allowed if the following requirement is met:
-    
-    *   Work with a TikTok sales representative to determine eligibility and obtain permission to run ads.
-        
-*   Examples of what is not allowed:
-    
-    *   Horse racing
-        
-    *   All other forms of online gambling ads
-        
-
-  
-
-**Non-casino games**
-
-*   Fantasy sports is allowed if the following requirement is met:
-    
-    *   Work with a TikTok sales representative to determine eligibility and obtain permission to run ads.
-        
-*   Rewarded gaming is allowed if the following requirement is met:
-    
-    *   Work with a TikTok sales representative to determine eligibility and obtain permission to run ads.
-        
-    *   Examples of what is allowed:
-        
-        *   Free skill-based games with money-out options
-            
-*   Lotteries are allowed if the following requirement are met:
-    
-    *   Work with a TikTok sales representative to determine eligibility and obtain permission to run ads.
-        
-*   Examples of what is not allowed:
-    
-    *   Daily fantasy sports
-        
-    *   All other forms of non-casino games are not allowed
-        
-
-  
-
-**Gambling Information is allowed if the following requirements are met:**
-
-*   Work with a TikTok Sales Representative to determine eligibility and obtain permission to run ads.
+*   Brick and mortar casinos or any other forms of offline gambling are not allowed.
     
 
   
+
+**Online gambling is not allowed.**
+
+*   Online casinos, sports betting, horse racing or any other forms of online gambling are not allowed.
+    
+
+  
+
+**Non-casino games are not allowed.**
+
+*   Fantasy and daily-fantasy sports, rewarded gaming, lotteries or any other forms of non-casino gambling are not allowed.
+    
+
+  
+
+**Social casino games are not allowed.**
+
+  
+
+**Gambling Information services are not allowed.**
 
 Australia
 

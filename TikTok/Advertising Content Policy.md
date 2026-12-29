@@ -462,7 +462,7 @@ The following list details the acceptable languages by market:
 Adult content
 =============
 
-Last updated: August 2026
+Last updated: December 2026
 
 Principle
 ---------
@@ -492,6 +492,8 @@ The following sections outline our Adult Content policy by category:
 
 Dating apps
 -----------
+
+  
 
 Dating app ads must not feature content that is discriminatory, exploitative, dishonest, or sexually inappropriate. Ads or landing pages that promote dating apps that are purely designed for casual sex are not allowed. In markets where dating app ads are allowed\*, the following requirements must be met:
 

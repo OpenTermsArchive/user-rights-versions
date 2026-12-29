@@ -668,8 +668,6 @@ Otherwise, the company responsible for the Services outside the United States an
 
 - - -
 
-**We've updated our Paid Features Terms, effective 12 November 2026. You can view the prior Paid Features Terms, which apply to all users until 12 November 2026,** [**here**](https://www.snap.com/terms/paid-features-old?lang=en-GB)**.**
-
 Paid Features Terms
 
 
